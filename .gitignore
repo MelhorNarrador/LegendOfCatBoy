@@ -1,0 +1,26 @@
+# Builds
+builds/
+*.exe
+*.zip
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Claude Code (definições pessoais)
+.claude/settings.local.json
+
+# Backups de ferramentas de arte e áudio
+*.bak
+*~
+*.rpp-bak
+*.tmp
+
+# Segredos
+.env
